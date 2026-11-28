@@ -5,7 +5,7 @@ def add(a, b):
 def multiply(a, b):
     return f"{a} * {b} = {a * b}"
 
-
-print("Calculator with multiplication")
+  
+print("Welcome to Calculator!")
 print(add(8, 7))
 print(multiply(8, 7))
